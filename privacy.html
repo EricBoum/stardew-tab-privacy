@@ -1,28 +1,71 @@
-<!DOCTYPE html>
-<html lang="zh">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>隐私权政策 - Stardew Tab</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Stardew Tab · 隐私政策 / Privacy Policy</title>
+  <style>
+    :root{color-scheme:light dark;--paper:#fffaf0;--ink:#382512;--pine:#145940;--rule:#d8cbb2}
+    body{margin:0 auto;padding:2rem clamp(1rem,5vw,3rem) 5rem;max-width:47rem;font:1rem/1.75 system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+    nav,header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:baseline}
+    header{padding-bottom:.8rem;border-bottom:2px solid var(--pine)}
+    article{padding:1rem 0;scroll-margin-top:1rem}
+    article+article{border-top:1px solid var(--rule)}
+    h1,h2,h3{line-height:1.35;color:var(--pine)}
+    h1,h2{font-size:1.85rem;margin-bottom:.25rem}h3{font-size:1.14rem;margin:1.6rem 0 .45rem}
+    time{font-size:.9rem}a{color:var(--pine);text-underline-offset:.18em}p{margin:.5rem 0}
+    @media (prefers-color-scheme:dark){:root{--paper:#17231f;--ink:#f7edd8;--pine:#a6e6bf;--rule:#506158}}
+  </style>
 </head>
 <body>
-  <h1>隐私权政策（Privacy Policy）</h1>
-  <p>本插件（Stardew Tab）不会收集、存储或上传任何用户的个人数据。</p>
-
-  <h2>我们如何使用权限：</h2>
-  <ul>
-    <li><strong>地理位置（geolocation）</strong>：仅用于获取当前城市的天气信息，定位信息不会被存储或发送到任何服务器。</li>
-    <li><strong>本地存储（storage）</strong>：用于保存用户选择的搜索引擎等偏好设置，仅保存在本地浏览器，不上传任何数据。</li>
-    <li><strong>主机权限（host_permissions）</strong>：仅用于调用百度搜索建议 API，获取关键词推荐，不进行页面注入或监控行为。</li>
-  </ul>
-
-  <h2>第三方服务：</h2>
-  <ul>
-    <li>百度搜索建议接口（https://suggestion.baidu.com）</li>
-    <li>天气 API（如启用）</li>
-  </ul>
-
-  <p>本插件为开源非商业项目，灵感来自《星露谷物语》，仅用于浏览器美化与实用功能扩展。</p>
-
-  <p><em>最后更新：2025年5月</em></p>
+  <header><strong>Stardew Tab</strong><nav><a href="#zh">简体中文</a><a href="#en" lang="en">English</a></nav></header>
+  <main>
+    <article id="zh">
+      <h1>隐私政策</h1>
+      <time datetime="2026-12-30">更新于 2026 年 12 月 30 日</time>
+      <p>本政策适用于 Chrome 与 Microsoft Edge 上的 Stardew Tab 2.5.0。无需注册账号。天气定位、搜索联想和在线图标默认关闭。点击新标签页右上方的设置按钮，可单独开启或关闭各项服务。关闭后会停止对应的后续请求。</p>
+      <h3>搜索和联想</h3>
+      <p>提交搜索时，扩展通过浏览器的搜索功能将关键词交给默认搜索引擎。若在当前页选择其他引擎，关键词会发送到所选引擎的网址，包括你添加的自定义地址。打开新标签页会重新使用浏览器默认引擎。</p>
+      <p>开启联想后，输入过程中尚未提交的文字会发送至百度或 Google。自动模式下，简体中文浏览器通常使用百度，其他语言使用 Google。Google 还会收到界面语言。联想提供方可与实际搜索引擎不同，可在引擎管理中单独选择或关闭。扩展不建立个人搜索历史。</p>
+      <h3>位置和天气</h3>
+      <p>在扩展中同意天气定位并取得浏览器定位权限后，扩展将经纬度四舍五入至小数点后两位，发送给和风天气（QWeather），用于获取今天和明天的预报。扩展只在本地缓存预报、时间及状态等信息，不把坐标写入新缓存。当天可复用预报。</p>
+      <p>在设置中关闭天气定位会停止后续定位和预报请求，并清除天气缓存。也可通过浏览器或系统设置撤销定位权限。自定义场景只调整背景效果，天气定位有独立开关。</p>
+      <h3>收藏和图标</h3>
+      <p>点击工具栏的扩展按钮时，扩展通过 activeTab 读取当前页面的标题和网址，用于预填表单。保存的收藏、分类、图标和说明保存在本地。打开收藏弹窗不会自动向图标服务查询当前网站。</p>
+      <p>启用在线图标后，扩展可从预设、导入或自定义的图标地址加载图片。获取图标时，包括编辑网址后离开输入框时，网站的主机名可能依次发送给 Google、FaviconKit 和 DuckDuckGo。图标地址所在的服务器会收到相应图片请求。关闭后仍可使用内置图标、本地缓存、上传的图片或文字图标。</p>
+      <h3>存储、删除和第三方处理</h3>
+      <p>扩展使用浏览器本地存储和 IndexedDB 保存偏好、授权选择、引擎、收藏、图标、天气预报和奇遇冷却记录。电量和时钟在本机显示。开发者不运营收集这些记录的服务器，不出售用户数据，也不使用广告跟踪。</p>
+      <p>可在界面中编辑或删除收藏。卸载扩展可移除其浏览器本地数据。导出的 JSON 文件由你保管，含分类收藏及相关图标，不含常用栏，卸载不会删除这些文件。导入会替换分类收藏。</p>
+      <p>网络服务会收到 IP 地址等连接信息。服务商依其各自政策处理请求。关闭功能不能撤回已发送的数据。下方列有相关服务及联系方式。</p>
+      <h3>仍使用旧版时</h3>
+      <p>2.4.1 等旧版可能根据浏览器权限自动向和风天气发送完整坐标并在本地缓存，输入时自动请求联想，或在打开收藏弹窗时向图标服务发送域名。2.5.0 启动时会尝试清除含旧坐标的天气缓存。请以实际安装版本为准。</p>
+    </article>
+    <article id="en" lang="en">
+      <h2>Privacy policy</h2>
+      <time datetime="2026-12-30">Updated December 30, 2026</time>
+      <p>This policy covers Stardew Tab 2.5.0 for Chrome and Microsoft Edge. No account is required. Location for weather, suggestions and online icons are off by default. Use Settings in the upper right of the new tab to enable or disable each service. Turning a service off stops further requests for that feature.</p>
+      <h3>Search and suggestions</h3>
+      <p>When you submit a query, the browser search API uses your default provider. If you select a different engine for the current tab, the query goes to that provider, including any custom search URL you configure. Each new tab starts with your browser default.</p>
+      <p>If enabled, suggestions send text to Baidu or Google as you type, even before submission. Automatic selection generally uses Baidu for Simplified Chinese browsers and Google for other languages. Google also receives the interface language. The suggestion provider may differ from your search engine. You can change it or switch it off for each engine. The extension does not build a personal search history.</p>
+      <h3>Location and weather</h3>
+      <p>After you opt in and grant browser location access, the extension sends latitude and longitude rounded to two decimal places to QWeather for today's and tomorrow's forecasts. Its local cache stores forecast information, time and status without coordinates. Forecasts can be reused on the same day.</p>
+      <p>Turning weather location off stops future location and forecast requests and clears the weather cache. You can also revoke location permission in browser or device settings. Custom scenery changes the background independently of this permission.</p>
+      <h3>Shortcuts and icons</h3>
+      <p>Opening the toolbar popup uses activeTab to read the current page title and URL and prefill the form. Saved shortcuts, folders, descriptions and icons stay in local storage. Opening the popup does not automatically send the site to an icon service.</p>
+      <p>If you enable online icons, preset, imported and custom image addresses may load from their respective hosts. Icon lookups, including those triggered when leaving an edited URL field, may send the site hostname to Google, FaviconKit and DuckDuckGo in sequence. Built-in, cached, uploaded and text icons remain available while online icons are off.</p>
+      <h3>Storage, deletion and third parties</h3>
+      <p>Browser storage and IndexedDB hold preferences, consent, engines, shortcuts, icons, forecasts and encounter cooldowns. Battery and time are displayed locally. The developer runs no server to collect these records, sells no user data and uses no advertising trackers.</p>
+      <p>You can edit or remove shortcuts. Uninstalling removes local extension data from the browser. JSON exports include folder shortcuts and associated icons, excluding the favorites bar. They remain under your control after uninstall. Import replaces the folder collection.</p>
+      <p>Network services receive connection information such as your IP address. Their own policies govern those requests. Turning a service off cannot retract previously sent information.</p>
+      <h3>Earlier versions</h3>
+      <p>Older versions such as 2.4.1 may automatically send full coordinates to QWeather with browser permission and cache them locally, request suggestions as you type or send a hostname when you open the popup. Version 2.5.0 attempts to remove older weather caches containing coordinates on startup. Check which version you have installed.</p>
+    </article>
+  </main>
+  <footer>
+    <h3>相关服务与联系渠道 / Services and contact</h3>
+    <p><a href="https://www.qweather.com/">和风天气 QWeather</a> · <a href="https://www.baidu.com/">百度 Baidu</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://ico.faviconkit.net/">FaviconKit</a> · <a href="https://duckduckgo.com/privacy">DuckDuckGo</a></p>
+    <p><a href="https://github.com/EricBoum/Stardew-tab/issues">项目反馈 / Project support</a> · <a href="mailto:zengpeng1622@gmail.com">zengpeng1622@gmail.com</a></p>
+  </footer>
 </body>
 </html>
